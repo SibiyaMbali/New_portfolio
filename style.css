@@ -18,7 +18,7 @@ section {
   max-width: 900px;        /* A4-ish width */
   margin: 60px auto;       /* space between sections */
   padding: 60px;
-  background: #ffffff;
+  background:white;
   border-radius: 12px;
   box-shadow: 0 20px 40px rgba(0,0,0,0.08);
 }
@@ -169,7 +169,7 @@ h2 {
   margin-bottom: 30px;
   padding: 25px;
   border-radius: 12px;
-  background: #f8fafc;
+  background: #a117c4;
   transition: transform 0.4s ease, box-shadow 0.4s ease;
   text-decoration: none;
   font-weight: 500;
@@ -197,6 +197,13 @@ h2 {
   border-radius: 10px;
 }
 
+.Calculater-img{
+  width: 120px;
+  margin: 15px 0;
+  border-radius: 10px;
+}
+
+
 /* ===== SKILLS ===== */
 .skills-grid {
   display: grid;
@@ -205,7 +212,7 @@ h2 {
 }
 
 .skill-category {
-  background: #f1f5f9;
+  background: #a117c4;
   padding: 25px;
   border-radius: 12px;
   transition: transform 0.4s ease;
@@ -230,6 +237,7 @@ h2 {
   display: flex;
   align-items: center;
   gap: 12px;
+
   
 }
 
