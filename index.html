@@ -5,39 +5,164 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mbali Sibiya | Portfolio</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
-   <header>
-    <header class="site-header">
-    <h1>Mbali Sibiya</h1>
-</header>
+   <header class="header">
+  <h1 class="logo">Mbali Sibiya</h1>
 
-  <!-- <header> -->
-    <!-- <header> -->
-    <!-- <header class="site-header"> -->
-    <!-- <h1>Mbali Sibiya</h1> -->
-<!-- </header> -->
+  <nav id="nav">
+    <ul class="nav-links">
+      <li><a href="#index">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header> 
 
-    <!-- <h1>Mbali Sibiya</h1> -->
-    <nav>
-      <ul>
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="about.html">About Me</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="projects.html">Projects</a></li>
-         <li><a href="skills.html">Skills</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <section class="hero">
+  <section class="hero" id="home">
     <h2>Hello, I'm Mbali 👋</h2>
-    <p>An IT student at DUT, passionate about technology and growth.</p>
-    <a href="about.html" class="btn">Learn More About Me</a>
+
+    <p id="typing-text" class="typing"></p>
+
+    <!-- <p>An IT student at DUT, passionate about technology and growth.</p> -->
+    <a href="#about." class="btn">View my projects</a>
+  </section>
+  <body>
+
+  
+<section id="about">
+  <h1>About Me</h1>
+
+  <div class="about">
+    <!-- LEFT: Profile image -->
+    <img src="images/profile.jpg" class="about-img" alt="Mbali Sibiya">
+
+
+
+    <!-- RIGHT: Text -->
+    <div class="bio fade-up show">
+      <p>
+        Hi! My name is <strong>Mbali Sibiya</strong>, and I am a third-year
+        student at <strong>Durban University of Technology (DUT)</strong>,
+        studying Information Technology.
+      </p>
+      <p>
+        I am passionate about technology, coding, and building solutions that
+        solve real-world problems.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+  <section id="projects">
+    <h1>My projets</h1>
+
+  <div class="projects-grid">
+  <div class="project-card fade-up show">
+    <h3>Calculator App</h3>
+    <p>Clean calculator app with basic arithmetic operations.</p>
+    <a href="#">View Project</a>
+  </div>
+
+  <div class="project-card fade-up show">
+    <h3>Weather App</h3>
+    <img src="images/Weather.JPG" class="weather-img">
+    <p>Responsive weather app built with HTML, CSS & JS.</p>
+    <a href="https://github.com/SibiyaMbali/Weather-App" target="_blank">
+      View Project
+    </a>
+  </div>
+</div>
   </section>
 
-  <footer>
-    <p>&copy; 2025 Mbali Sibiya | All Rights Reserved</p>
-  </footer>
+
+  <section id ="skills">
+    <h1>Skills</h1>
+    <div class="skills-grid">
+
+      <div class="skill-category">
+        <h3>💡 Frameworks & Libraries</h3>
+        <ul>
+          <li>Console Applications</li>
+          <li>Windows Forms Applications</li>
+          <li>ASP.NET Web Applications</li>
+          <li>Unit Test Projects</li>
+        </ul>
+      </div>
+
+      <div class="skill-category">
+        <h3>👩‍💻 Programming Languages</h3>
+        <ul>
+          <li>JavaScript</li>
+          <li>C#</li>
+        </ul>
+      </div>
+
+      <div class="skill-category">
+        <h3>🌐 Tools & Technologies</h3>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+        </ul>
+      </div>
+
+    </div>
+
+    </section>
+
+  <section id="contact">
+    <h1>Contact</h1>
+     <section class="contact-me">
+    <h2>Contact Me</h2>
+    <p>Let’s connect! You can reach me through any of the following platforms:</p>
+
+    <div class="contact-list">
+      <div class="contact-item">
+        <i class="fa-brands fa-whatsapp"></i>
+        <a href="https://wa.me/27663828667" target="_blank">WhatsApp</a>
+      </div>
+
+      <div class="contact-item">
+        <i class="fa-brands fa-linkedin"></i>
+        <a href="https://www.linkedin.com/in/mbali-sibiya-2b2923372/" target="_blank">LinkedIn</a>
+      </div>
+
+      <div class="contact-item">
+        <i class="fa-brands fa-github"></i>
+        <a href="https://github.com/SibiyaMbali" target="_blank">GitHub</a>
+      </div>
+
+      <div class="contact-item">
+        <i class="fa-solid fa-phone"></i>
+        <a href="tel:+27663828667">066 382 8667</a>
+      </div>
+
+      <div class="contact-item">
+        <i class="fa-solid fa-envelope"></i>
+        <a href="mailto:mesibiya13@gmail.com">mesibiya13@gmail.com</a>
+      </div>
+    </div>
+  </section>
+  
+   
+<section>
+  <h2>Leave a message</h2>
+  <p>If you are interested in working with me or have any questions, feel free to send a message.</p>
+  <form 
+  action="https://formspree.io/f/xreezyvv" method="POST" id="contactForm">
+  
+  <input type="text" name="name" placeholder="Enter your Name" required>
+  <input type="email" name="email" placeholder="Enter Email" required>
+  <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+  <button type="submit">Send Message</button>
+</form>
+
+  </section>
+  <script src="index.js"></script>
+</body>
 </body>
 </html>
