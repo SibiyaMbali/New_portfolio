@@ -145,28 +145,37 @@ if (aboutImg) {
 
 
 
+// 
 const form = document.getElementById("contactForm");
-const successMessage = document.querySelector(".success-message");
+const status = document.getElementById("form-status");
 
 if (form) {
-  form.addEventListener("submit", async function (e) {
+  form.addEventListener("submit", async (e) => {
     e.preventDefault();
 
-    const formData = new FormData(form);
+    const data = new FormData(form);
 
-    const response = await fetch("https://formspree.io/f/abcdwxyz", {
-      method: "POST",
-      body: formData,
-      headers: {
-        Accept: "application/json"
+    try {
+      const response = await fetch("https://formspree.io/f/xreezyvv", {
+        method: "POST",
+        body: data,
+        headers: {
+          Accept: "application/json"
+        }
+      });
+
+      if (response.ok) {
+        status.textContent = "Message sent successfully 😊";
+        status.style.color = "green";
+        form.reset();
+      } else {
+        status.textContent = "Something went wrong. Please try again.";
+        status.style.color = "red";
       }
-    });
 
-    if (response.ok) {
-      form.reset(); // ✅ clears inputs
-      successMessage.style.display = "block";
-    } else {
-      alert("Oops! Something went wrong. Please try again.");
+    } catch (error) {
+      status.textContent = "Network error. Please try again.";
+      status.style.color = "red";
     }
   });
 }

@@ -8,7 +8,7 @@
 }
 
 body {
-  background: #e5e7eb; /* page background */
+  background: #24032c; /* page background */
   color: black;
   line-height: 1.6;
 }
@@ -18,7 +18,7 @@ section {
   max-width: 900px;        /* A4-ish width */
   margin: 60px auto;       /* space between sections */
   padding: 60px;
-  background:white;
+  background:beige;
   border-radius: 12px;
   box-shadow: 0 20px 40px rgba(0,0,0,0.08);
 }
@@ -212,7 +212,7 @@ h2 {
 }
 
 .skill-category {
-  background: #a117c4;
+  background: #270630;
   padding: 25px;
   border-radius: 12px;
   transition: transform 0.4s ease;
@@ -237,8 +237,6 @@ h2 {
   display: flex;
   align-items: center;
   gap: 12px;
-
-  
 }
 
 .contact-item a {
@@ -331,3 +329,7 @@ form button:hover {
   width: 100%;
 }
 
+#form-status {
+  margin-top: 10px;
+  font-weight: 500;
+}

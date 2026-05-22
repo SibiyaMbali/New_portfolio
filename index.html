@@ -28,7 +28,7 @@
     <p id="typing-text" class="typing"></p>
 
     <!-- <p>An IT student at DUT, passionate about technology and growth.</p> -->
-    <a href="#about." class="btn">View my projects</a>
+    <a href="#projects." class="btn">View my projects</a>
   </section>
   <body>
 
@@ -45,9 +45,9 @@
     <!-- RIGHT: Text -->
     <div class="bio fade-up show">
       <p>
-        Hi! My name is <strong>Mbali Sibiya</strong>, and I am a third-year
-        student at <strong>Durban University of Technology (DUT)</strong>,
-        studying Information Technology.
+        Hi! My name is Mbali Sibiya, and I am a third-year
+       <strong>ICT student</strong> at Durban University of Technology <strong>(DUT)</strong>,
+        specializing in application development.
       </p>
       <p>
         I am passionate about technology, coding, and building solutions that
@@ -156,10 +156,36 @@
   <form 
   action="https://formspree.io/f/xreezyvv" method="POST" id="contactForm">
   
-  <input type="text" name="name" placeholder="Enter your Name" required>
+  <!-- <input type="text" name="name" placeholder="Enter your Name" required>
   <input type="email" name="email" placeholder="Enter Email" required>
   <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+  <button type="submit">Send Message</button> -->
+  <form id="contactForm">
+  <input 
+    type="text" 
+    name="name" 
+    placeholder="Enter your Name" 
+    required
+  >
+
+  <input 
+    type="email" 
+    name="email" 
+    placeholder="Enter Email" 
+    required
+  >
+
+  <textarea 
+    name="message" 
+    rows="5" 
+    placeholder="Your Message" 
+    required
+  ></textarea>
+
   <button type="submit">Send Message</button>
+
+  <p id="form-status"></p>
+</form>
 </form>
 
   </section>
