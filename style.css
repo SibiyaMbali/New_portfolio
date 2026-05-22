@@ -8,7 +8,7 @@
 }
 
 body {
-  background: #24032c; /* page background */
+  background:black; /* page background */
   color: black;
   line-height: 1.6;
 }
@@ -39,7 +39,7 @@ h2 {
   top: 0;
   left: 0;
   width: 100%;
-  background: #ffffff;
+  background:#876091;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -69,7 +69,7 @@ h2 {
 
 .nav-links a.active,
 .nav-links a:hover {
-  color: #1e3a8a;
+  color:white;
 }
 
 /* ===== HERO ===== */
@@ -91,7 +91,7 @@ h2 {
   display: inline-block;
   margin-top: 20px;
   padding: 12px 25px;
-  background: #1e3a8a;
+  background: #10245f;
   color: #fff;
   border-radius: 30px;
   text-decoration: none;
@@ -100,7 +100,7 @@ h2 {
 
 .btn:hover {
   transform: translateY(-4px);
-  background: #10245f;
+  background:#876091;
 }
 
 /* ===== ABOUT ===== */
@@ -169,7 +169,7 @@ h2 {
   margin-bottom: 30px;
   padding: 25px;
   border-radius: 12px;
-  background: #a117c4;
+  background: #876091;
   transition: transform 0.4s ease, box-shadow 0.4s ease;
   text-decoration: none;
   font-weight: 500;
@@ -181,13 +181,13 @@ h2 {
 }
 .project-card a {
   text-decoration: none;   /* remove underline */
-  color: #a50e66;         
+  color: white;         
   font-weight: 500;
   cursor: pointer;
 }
 
 .project-card a:hover {
-  color: #1e3a8a;
+  color: #271ad4;
 }
 
 
@@ -212,7 +212,8 @@ h2 {
 }
 
 .skill-category {
-  background: #270630;
+  background:#876091;
+  /* color: #fff; */
   padding: 25px;
   border-radius: 12px;
   transition: transform 0.4s ease;
@@ -261,13 +262,13 @@ form input,
 form textarea {
   padding: 12px;
   border-radius: 8px;
-  border: 1px solid #cbd5e1;
+  border: 1px solid #876091;
 }
 
 form button {
   align-self: flex-start;
-  background: #1e3a8a;
-  color: white;
+  background: #876091;
+  color:white;
   border: none;
   padding: 12px 25px;
   border-radius: 25px;
@@ -332,4 +333,32 @@ form button:hover {
 #form-status {
   margin-top: 10px;
   font-weight: 500;
+}
+/* ===== EDUCATION ===== */
+
+.education-card {
+  background: #876091;;
+  border-radius: 16px;
+  padding: 35px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.1);
+}
+
+.education-content h2 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.education-course {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.education-year {
+  color: white;
+  margin-bottom: 15px;
 }

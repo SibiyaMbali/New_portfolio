@@ -1,10 +1,5 @@
 
-// if (form) {
-//   form.addEventListener("submit", function (e) {
-//     e.preventDefault();
-//     alert("Thank you for your message! Mbali will get back to you soon 😊");
-//     form.reset();
-//   });
+
 document.addEventListener("DOMContentLoaded", () => {
   const typingEl = document.getElementById("typing-text");
   if (!typingEl) return;
@@ -32,51 +27,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   typeLoop();
 });
-//Image s
-// const aboutImg = document.querySelector(".about-img");
 
-// if (aboutImg) {
-//   // Floating animation
-//   let floatAngle = 0;
 
-//   function floatImage() {
-//     floatAngle += 0.05;
-//     const y = Math.sin(floatAngle) * 6;
-//     aboutImg.style.transform = `translateY(${y}px)`;
-//     requestAnimationFrame(floatImage);
-//   }
-
-//   floatImage();
-
-  // Mouse interaction
-  // aboutImg.addEventListener("mousemove", (e) => {
-  //   const rect = aboutImg.getBoundingClientRect();
-  //   const x = e.clientX - rect.left;
-  //   const y = e.clientY - rect.top;
-
-  //   const centerX = rect.width / 2;
-  //   const centerY = rect.height / 2;
-
-  //   const rotateX = ((y - centerY) / centerY) * -10;
-  //   const rotateY = ((x - centerX) / centerX) * 10;
-
-  //   aboutImg.style.transform = `
-  //     perspective(600px)
-  //     rotateX(${rotateX}deg)
-  //     rotateY(${rotateY}deg)
-  //     scale(1.05)
-  //   `;
-  // });
-
-//   aboutImg.addEventListener("mouseleave", () => {
-//     aboutImg.style.transform = `
-//       perspective(600px)
-//       rotateX(0deg)
-//       rotateY(0deg)
-//       scale(1)
-//     `;
-//   });
-// }
 const img = document.querySelector(".about-img");
 
 if (img) {
@@ -217,17 +169,4 @@ if (form) {
  };
 
 
-
-//  window.addEventListener('scroll', revealOnScroll);
-//  window.addEventListener('load', revealOnScroll);
-
-// // /* ===== SMOOTH SCROLL ===== */
-//  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-//    anchor.addEventListener('click', function (e) {
-//      e.preventDefault();
-//      document.querySelector(this.getAttribute('href')).scrollIntoView({
-//        behavior: 'smooth'
-//      });
-//    });
-//  });
 
